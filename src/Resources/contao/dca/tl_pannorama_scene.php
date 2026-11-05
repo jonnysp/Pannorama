@@ -8,8 +8,8 @@ use Contao\FilesModel;
 use Contao\Image;
 use Contao\Image\ResizeConfiguration;
 use Contao\CoreBundle\DataContainer\RecordLabel;
-use Pannorama\Model\PannoramaHotspotModel;
 
+use Jonnysp\Pannorama\Model\PannoramaHotspotModel;
 
 /**
  * Table tl_recipes

@@ -104,7 +104,7 @@
 
       <trans-unit id="tl_pannorama_scene.useminmaxpitch.0">
         <source>Limit vertical FOV</source>
-        <target>begreinze Vert. Sichtfeld</target>
+        <target>begrenze Vert. Sichtfeld</target>
       </trans-unit>
       <trans-unit id="tl_pannorama_scene.useminmaxpitch.1">
         <source>Restrict the vertical field of view angle.</source>

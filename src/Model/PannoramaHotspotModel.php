@@ -1,5 +1,5 @@
 <?php
-namespace Pannorama\Model;
+namespace Jonnysp\Pannorama\Model;
 
 use Contao\Model;
 

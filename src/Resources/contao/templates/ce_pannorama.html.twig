@@ -1,9 +1,11 @@
-<div class="{{class}}" {{cssID}} {% if style %} style="{{ style }}" {% endif %}>
-	<div id="panorama{{id}}"></div>
-	<script>
-		pannellum.viewer('panorama{{id}}', {{pannorama|raw}} );
-	</script>
-</div>
+<link rel="stylesheet" href="{{ asset('bundles/jonnysppannorama/pannellum.css') }}">
+<link rel="stylesheet" href="{{ asset('bundles/jonnysppannorama/hotspots.css') }}">
+<script type="text/javascript" src="{{ asset('bundles/jonnysppannorama/pannellum.js') }}"></script>
 
+<div style="height:400px;" id="panorama{{ pannoramaviewer|default() }}" class="{{class|default()}}"></div>
 
-
+<script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", function() {
+        pannellum.viewer("panorama{{ pannoramaviewer|default() }}", {{ pannorama|raw }})
+    });
+</script>

@@ -4,7 +4,7 @@ use Contao\DC_Table;
 use Contao\DataContainer;
 use Contao\Backend;
 
-use Pannorama\Model\PannoramaSceneModel;
+use Jonnysp\Pannorama\Model\PannoramaSceneModel;
 /**
  * Table tl_cds
  */

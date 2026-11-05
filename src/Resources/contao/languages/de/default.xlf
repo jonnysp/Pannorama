@@ -11,6 +11,12 @@
         <source>Create your own Pannorama</source>
         <target>Erstellen Sie Ihr eigenes Panorama</target>
       </trans-unit>
+  
+      <trans-unit id="CTE.pannorama">
+          <source>Pannorama</source>
+          <target>Pannorama</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

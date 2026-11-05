@@ -1,8 +1,5 @@
 <?php
 
-use Pannorama\Model\PannoramaHotspotModel;
-use Pannorama\Model\PannoramaSceneModel;
-
 use Contao\DC_Table;
 use Contao\DataContainer;
 use Contao\Backend;
@@ -10,6 +7,8 @@ use Contao\System;
 use Contao\Image\ResizeConfiguration;
 use Contao\CoreBundle\DataContainer\RecordLabel;
 
+use Jonnysp\Pannorama\Model\PannoramaHotspotModel;
+use Jonnysp\Pannorama\Model\PannoramaSceneModel;
 /**
  * Table tl_recipes
  */

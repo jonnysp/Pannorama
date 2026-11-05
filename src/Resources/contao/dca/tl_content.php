@@ -1,10 +1,11 @@
 <?php
 use Contao\System;
-use Pannorama\Model\PannoramaModel;
 use Contao\Backend;
 use Contao\DataContainer;
 use Contao\StringUtil;
 use Contao\Image;
+
+use Jonnysp\Pannorama\Model\PannoramaModel;
 
 $GLOBALS['TL_DCA']['tl_content']['palettes']['pannorama_viewer'] = '{type_legend},type;{pannorama_legend},pannoramaviewer;{protected_legend:hide},protected;{expert_legend:hide},cssID,space;{invisible_legend:hide},invisible,start,stop';
 

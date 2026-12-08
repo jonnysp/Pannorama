@@ -509,7 +509,12 @@ class tl_pannorama_scene extends Backend
 
 		}
 
-		return RecordLabel::fromHtml($label);
+		if (class_exists(RecordLabel::class)) {
+			return RecordLabel::fromHtml($label);
+		} else {
+			return $label;
+		}
+
 
     }
 

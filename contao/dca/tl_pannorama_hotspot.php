@@ -227,7 +227,12 @@ class tl_pannorama_hotspot extends Backend{
 			$out = '<img src="bundles/jonnysppannorama/images/information_big.svg" style="float:left;height:25px;" />'. $out;
 		}
 
-		return RecordLabel::fromHtml($out.'</table>');
+
+		if (class_exists(RecordLabel::class)) {
+			return RecordLabel::fromHtml($out.'</table>');
+		} else {
+			return $out.'</table>';
+		}
 
     }
 

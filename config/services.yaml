@@ -4,6 +4,4 @@ services:
         autoconfigure: true
 
     Jonnysp\Pannorama\:
-        resource: ../
-        exclude:
-            - ../Resources/*
+        resource: ../src/

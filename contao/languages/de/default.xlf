@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file datatype="plaintext" original="src/Resources/contao/languages/en/default.xlf" source-language="en" target-language="en">
+  <file datatype="plaintext" original="contao/languages/de/default.xlf" source-language="en" target-language="de">
     <body>
       <!-- Content Element (CTE) Type Definition -->
       <trans-unit id="CTE.pannorama_viewer.0">
@@ -9,12 +9,14 @@
       </trans-unit>
       <trans-unit id="CTE.pannorama_viewer.1">
         <source>Create your own Pannorama</source>
-        <target>Create your own Panorama</target>
+        <target>Erstellen Sie Ihr eigenes Panorama</target>
       </trans-unit>
+  
       <trans-unit id="CTE.pannorama">
           <source>Pannorama</source>
           <target>Pannorama</target>
       </trans-unit>
+
     </body>
   </file>
 </xliff>

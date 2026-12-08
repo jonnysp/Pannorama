@@ -1,0 +1,9 @@
+<div style="height:400px;" id="panorama{{ pannoramaviewer|default() }}" class="{{class|default()}}"></div>
+
+<script type="text/javascript">
+
+
+ (function () {
+        pannellum.viewer("panorama{{ pannoramaviewer|default() }}", {{ pannorama|raw }})
+     })();
+</script>

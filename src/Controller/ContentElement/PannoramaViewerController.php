@@ -35,6 +35,10 @@ class PannoramaViewerController extends AbstractContentElementController
         $rootDir = $container->getParameter('kernel.project_dir');
         $objPannorama = PannoramaModel::findByPK($model->pannoramaviewer);
 
+        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/pannellum.css|static';
+        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/hotspots.css|static';
+        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/jonnysppannorama/pannellum.js|static';
+
         $config = [];
 
         if ($objPannorama !== null) {

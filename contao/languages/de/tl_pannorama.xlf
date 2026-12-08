@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file datatype="plaintext" original="src/Resources/contao/languages/en/tl_pannorama.xlf" source-language="en" target-language="en">
+  <file datatype="plaintext" original="contao/languages/de/tl_pannorama.xlf" source-language="en" target-language="de">
     <body>
       <!-- Fields -->
       <trans-unit id="tl_pannorama.title.0">
         <source>Title</source>
-        <target>Title</target>
+        <target>Titel</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.title.1">
         <source>Please enter the panorama title.</source>
-        <target>Please enter the panorama title.</target>
+        <target>Geben Sie hier den Pannoramatitel ein.</target>
       </trans-unit>
 
       <trans-unit id="tl_pannorama.autoLoad.0">
         <source>Autoload</source>
-        <target>Autoload</target>
+        <target>Automatisch starten</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.autoLoad.1">
         <source>Enable to start the panorama automatically.</source>
-        <target>Enable to start the panorama automatically.</target>
+        <target>aktivieren um das Pannorama automatisch zu starten</target>
       </trans-unit>
 
       <trans-unit id="tl_pannorama.loadButtonLabel.0">
         <source>Load button label</source>
-        <target>Load button label</target>
+        <target>Lade Knopf Text</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.loadButtonLabel.1">
         <source></source>
@@ -32,29 +32,29 @@
 
       <trans-unit id="tl_pannorama.preview.0">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>Vorschau</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.preview.1">
         <source>Preview for non-autoload panos.</source>
-        <target>Preview for panoramas that do not start automatically.</target>
+        <target>Vorschau für nicht automatisch starten,</target>
       </trans-unit>
 
       <trans-unit id="tl_pannorama.sceneFadeDuration.0">
         <source>Scene fade duration</source>
-        <target>Transition time</target>
+        <target>Übergangszeit</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.sceneFadeDuration.1">
         <source>Scene fade duration</source>
-        <target>Scene transition time in milliseconds.</target>
+        <target>Übergangszeit</target>
       </trans-unit>
 
       <trans-unit id="tl_pannorama.hotSpotDebug.0">
         <source>Debug mode</source>
-        <target>Debug mode</target>
+        <target>Debugmodus</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.hotSpotDebug.1">
         <source>Do not activate in live mode!</source>
-        <target>Do not activate in live mode!</target>
+        <target>nicht im Live Modus aktivieren!</target>
       </trans-unit>
 
       <trans-unit id="tl_pannorama.firstScene.0">
@@ -69,7 +69,7 @@
       <!-- Legends -->
       <trans-unit id="tl_pannorama.title_legend">
         <source>Global settings</source>
-        <target>Global settings</target>
+        <target>Grundeinstellungen</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.debug_legend">
         <source>Debug</source>
@@ -77,68 +77,68 @@
       </trans-unit>
       <trans-unit id="tl_pannorama.preview_legend">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>Vorschau</target>
       </trans-unit>
       
       <!-- Custom Messages / Errors -->
       <trans-unit id="tl_pannorama.notcubemap">
         <source>Image is not a cubemap format!</source>
-        <target>Image is not a cubemap format!</target>
+        <target>Bild ist kein Cubemap Format!</target>
       </trans-unit>
 
       <!-- Buttons -->
       <trans-unit id="tl_pannorama.new.0">
         <source>New Panorama</source>
-        <target>New Panorama</target>
+        <target>Neues Pannorama</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.new.1">
         <source>Create a new panorama</source>
-        <target>Create a new panorama</target>
+        <target>Eine neues Pannorama anlegen</target>
       </trans-unit>
       
       <trans-unit id="tl_pannorama.show.0">
         <source>Panorama details</source>
-        <target>Panorama details</target>
+        <target>Pannorama details</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.show.1">
         <source>Show details of panorama ID %s</source>
-        <target>Show details of panorama ID %s</target>
+        <target>Details des Pannoramas ID %s anzeigen</target>
       </trans-unit>
       
       <trans-unit id="tl_pannorama.edit.0">
         <source>Edit panorama</source>
-        <target>Edit panorama</target>
+        <target>Pannorama bearbeiten</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.edit.1">
         <source>Edit panorama ID %s</source>
-        <target>Edit panorama ID %s</target>
+        <target>Pannorama ID %s bearbeiten</target>
       </trans-unit>
       
       <trans-unit id="tl_pannorama.editheader.0">
         <source>Edit scenes</source>
-        <target>Edit scenes</target>
+        <target>Scenen bearbeiten</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.editheader.1">
         <source>Edit scenes</source>
-        <target>Edit scenes</target>
+        <target>Scenen bearbeiten</target>
       </trans-unit>
       
       <trans-unit id="tl_pannorama.copy.0">
         <source>Copy panorama</source>
-        <target>Copy panorama</target>
+        <target>Pannorama kopieren</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.copy.1">
         <source>Copy panorama ID %s</source>
-        <target>Copy panorama ID %s</target>
+        <target>Pannorama ID %s kopieren</target>
       </trans-unit>
       
       <trans-unit id="tl_pannorama.delete.0">
         <source>Delete panorama</source>
-        <target>Delete panorama</target>
+        <target>Pannorama löschen</target>
       </trans-unit>
       <trans-unit id="tl_pannorama.delete.1">
         <source>Delete panorama ID %s</source>
-        <target>Delete panorama ID %s</target>
+        <target>Pannorama ID %s löschen</target>
       </trans-unit>
     </body>
   </file>

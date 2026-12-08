@@ -1,8 +1,6 @@
 <?php
 
 use Contao\ArrayUtil;
-use Contao\System;
-use Symfony\Component\HttpFoundation\Request;
 
 use Jonnysp\Pannorama\Model\PannoramaModel;
 use Jonnysp\Pannorama\Model\PannoramaHotspotModel;
@@ -23,5 +21,3 @@ $GLOBALS['BE_MOD']['pannorama']['pannorama' ] = array
 $GLOBALS['BE_FFL']['pannoramasceneposition']   = PannoramaScenePositionSelector::class;
 $GLOBALS['BE_FFL']['pannoramahotspotposition'] = PannoramaHotspotPositionSelector::class;
 $GLOBALS['BE_FFL']['pannoramatargetposition']  = PannoramaTargetPositionSelector::class;
-
-$GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/pannorama.css|static';

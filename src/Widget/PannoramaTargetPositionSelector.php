@@ -22,9 +22,9 @@ class PannoramaTargetPositionSelector extends Widget
     {
         $this->loadLanguageFile('tl_pannorama');
         
-        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/jonnysppannorama/pannellum.js';
-        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/pannellum.css';
-        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/hotspots.css';
+//        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/jonnysppannorama/pannellum.js';
+//        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/pannellum.css';
+//        $GLOBALS['TL_CSS'][] = 'bundles/jonnysppannorama/hotspots.css';
 
         $container = System::getContainer();
         $rootDir = $container->getParameter('kernel.project_dir');

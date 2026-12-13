@@ -106,7 +106,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_hotspot'] = array
 // Palettes
 	'palettes' => array
 	(
-		'__selector__'  => array('type', 'scene', 'info'),
+		'__selector__'  => array('type'),
 		'default'       => '{title_legend},type,title,cssClass,position;',
 		'scene'         => '{title_legend},type,title;{scene_legend},sceneId,cssClass;position,targetposition;',
 		'info'  		=> '{title_legend},type,title;{info_legend},url,cssClass;position;',

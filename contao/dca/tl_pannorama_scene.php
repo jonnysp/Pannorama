@@ -120,7 +120,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 	// Palettes
 	'palettes' => array
 	(
-		'__selector__'    => array('type','showTitle','compass','autoRotateOn'),
+		'__selector__'    => array('type'),
 		'default'         => '{title_legend},type,title,showTitle;{controls_legend:hide},showZoomCtrl,showFullscreenCtrl;{zoom_legend:hide},keyboardZoom,doubleClickZoom,mouseZoom;{compass_legend:hide},compass;{rotate_legend:hide},autoRotateOn,draggable;{scene_legend},panorama;position,useminmaxpitch,useminmaxyaw,useminmaxhfov,minPitch,minYaw,minHfov,maxPitch,maxYaw,maxHfov;',
 		'equirectangular' => '{title_legend},type,title,showTitle;{controls_legend:hide},showZoomCtrl,showFullscreenCtrl;{zoom_legend:hide},keyboardZoom,doubleClickZoom,mouseZoom;{compass_legend:hide},compass;{rotate_legend:hide},autoRotateOn,draggable;{scene_legend},panorama;position,useminmaxpitch,useminmaxyaw,useminmaxhfov,minPitch,minYaw,minHfov,maxPitch,maxYaw,maxHfov;',
 		'cubemap_single'  => '{title_legend},type,title,showTitle;{controls_legend:hide},showZoomCtrl,showFullscreenCtrl;{zoom_legend:hide},keyboardZoom,doubleClickZoom,mouseZoom;{compass_legend:hide},compass;{rotate_legend:hide},autoRotateOn,draggable;{scene_legend},panorama;position,useminmaxpitch,useminmaxyaw,useminmaxhfov,minPitch,minYaw,minHfov,maxPitch,maxYaw,maxHfov;',
@@ -161,7 +161,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 			'flag'      => 1,
 			'options'   => array('equirectangular','cubemap_single', 'cubemap_multi'),
 			'reference' => &$GLOBALS['TL_LANG']['tl_pannorama_scene'],
-			'eval'      => array('includeBlankOption' => false,'submitOnChange' => true,'mandatory' => true,'tl_class'=> 'w50'),
+			'eval'      => array('submitOnChange' => true, 'includeBlankOption' => false, 'mandatory' => true, 'tl_class'=> 'w50'),
 			'sql'       => "varchar(128) NOT NULL default 'equirectangular'"
 		),
 		'showTitle' => array
@@ -169,7 +169,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['showTitle'],
 			'inputType'               => 'checkbox',
 			'isBoolean'				  => true,
-			'eval'                    => array('submitOnChange' => true,'tl_class'=>'w50'),
+			'eval'                    => array('tl_class'=>'w50'),
 			'sql'                     => array('type' => 'boolean', 'default' => false)
 		),
 		'title' => array
@@ -195,7 +195,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 			'default'				  => true,
 			'inputType'               => 'checkbox',
 			'isBoolean'				  => true,
-			'eval'                    => array( 'submitOnChange' => true,'tl_class'=>'w100'),
+			'eval'                    => array('tl_class'=>'w100'),
 			'sql'                     => array('type' => 'boolean', 'default' => true)
 		),
 
@@ -205,7 +205,7 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 			'default'				  => true,
 			'inputType'               => 'checkbox',
 			'isBoolean'				  => true,
-			'eval'                    => array( 'submitOnChange' => true,'tl_class'=>'w100'),
+			'eval'                    => array('tl_class'=>'w100'),
 			'sql'                     => array('type' => 'boolean', 'default' => true)
 		),
 
@@ -248,49 +248,49 @@ $GLOBALS['TL_DCA']['tl_pannorama_scene'] = array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panorama'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramafront' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramafront'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramaright' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramaright'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramaback' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramaback'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramaleft' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramaleft'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramaup' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramaup'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'panoramadown' => array
 		(
 			'label'                   => &$GLOBALS['TL_LANG']['tl_pannorama_scene']['panoramadown'],
 			'inputType'               => 'fileTree',
-			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true, 'extensions'=>'%contao.image.valid_extensions%'),
+			'eval'                    => array('fieldType'=>'radio', 'files'=>true, 'filesOnly'=>true,'mandatory' => true, 'extensions'=>'%contao.image.valid_extensions%'),
 			'sql'                     => "binary(16) NULL",
 		),
 		'compass' => array
@@ -458,18 +458,24 @@ class tl_pannorama_scene extends Backend
 
 		    case 'equirectangular':
 				$imagefile = FilesModel::findByUuid($arrRow['panorama']);
-				if ($imagefile !== null && file_exists($rootDir . '/' . $imagefile->path))
-				{
-					$label = Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefile->path, (new ResizeConfiguration())->setWidth(200)->setHeight(100)->setMode(ResizeConfiguration::MODE_BOX)->setZoomLevel(100))->getUrl($rootDir), '', 'style="float:left;"') . $label;
+
+				if($imagefile){
+					if (file_exists($rootDir . '/' . $imagefile->path))
+					{
+						$label = Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefile->path, (new ResizeConfiguration())->setWidth(200)->setHeight(100)->setMode(ResizeConfiguration::MODE_BOX)->setZoomLevel(100))->getUrl($rootDir), '', 'style="float:left;"') . $label;
+					}
 				}
+
 				break;
 
 		    case 'cubemap_single':
 
 				$imagefile = FilesModel::findByUuid($arrRow['panorama']);
-				if ($imagefile !== null && file_exists($rootDir . '/' . $imagefile->path))
-				{
-					$label = Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefile->path, (new ResizeConfiguration())->setWidth(200)->setHeight(150)->setMode(ResizeConfiguration::MODE_BOX)->setZoomLevel(100))->getUrl($rootDir), '', 'style="float:left;"'). $label;
+				if($imagefile){
+					if (file_exists($rootDir . '/' . $imagefile->path))
+					{
+						$label = Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefile->path, (new ResizeConfiguration())->setWidth(200)->setHeight(150)->setMode(ResizeConfiguration::MODE_BOX)->setZoomLevel(100))->getUrl($rootDir), '', 'style="float:left;"'). $label;
+					}
 				}
 				break;
 
@@ -484,27 +490,30 @@ class tl_pannorama_scene extends Backend
 				$imageback = FilesModel::findByUuid($arrRow['panoramaback']);
 				$imagedown = FilesModel::findByUuid($arrRow['panoramadown']);
 
-		        $label = '<table border="0" style="float:left;height:150px;width:200px;">
-					<tr>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagepaup->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagepaup->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					</tr>
-					<tr>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageleft->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageleft->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagefront->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefront->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageright->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageright->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageback->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageback->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					</tr>
-					<tr>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					  <td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagedown->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagedown->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					  <td style="font-size:0px;padding:0px">&nbsp;</td>
-					</tr>
-					</table>'.' '.$label;
-		        
+				if($imagepaup && $imageleft && $imagefront && $imageright && $imageback && $imagedown){
+
+					$label = '<table border="0" style="float:left;height:150px;width:200px;">
+						<tr>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagepaup->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagepaup->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						</tr>
+						<tr>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageleft->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageleft->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagefront->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagefront->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageright->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageright->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imageback->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imageback->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						</tr>
+						<tr>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						<td style="font-size:0px;padding:0px">'. (file_exists($rootDir . '/' . $imagedown->path) == true ? Image::getHtml(System::getContainer()->get('contao.image.factory')->create($rootDir . '/' . $imagedown->path, $resizeconfig)->getUrl($rootDir), '', '') : '' ) . '</td>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						<td style="font-size:0px;padding:0px">&nbsp;</td>
+						</tr>
+						</table>'.' '.$label;
+
+				}
 		        break;
 
 		}
